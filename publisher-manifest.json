@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "3b66c32a25bcaceab23f55ae",
+  "owner": "trvmrbhaw",
+  "repo": "page-72c7cac0ba22bdd12a6dbfb8",
+  "title": "小火箭id",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "72c7cac0ba22bdd12a6dbfb8",
+      "a": "小火箭id",
+      "b": "",
+      "entity": "小火箭id",
+      "brand": "小火箭id",
+      "separator": "",
+      "path": "index.html",
+      "hash": "e66be205d8478492a85b186aa3f6141750179b10e49601b861b49b4659100bc5",
+      "content": {
+        "keyword1": "小火箭id",
+        "keyword2": "",
+        "primary_entity": "小火箭id",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "小火箭id为您提供专业的VPN加速器与机场订阅服务，安全稳定的网络加速方案，解锁全球流媒体与游戏加速。立即下载官方客户端，享受高速稳定连接。",
+          "AI_DESCRIPTION": "小火箭id为您提供专业的VPN加速器与机场订阅服务，安全稳定的网络加速方案，解锁全球流媒体与游戏加速。立即下载官方客户端，享受高速稳定连接。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        :root {\n            --coral: #FF6B35;\n            --warm-white: #F8F4F0;\n            --dark: #2C2C2C;\n            --light-text: #666;\n        }\n        * { box-sizing: border-box; }\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\n            background: var(--warm-white);\n            color: var(--dark);\n            line-height: 1.7;\n            margin: 0;\n            padding: 0;\n            min-height: 100vh;\n        }\n        main {\n            max-width: 780px;\n            margin: 0 auto;\n            padding: 20px;\n        }\n        header {\n            text-align: center;\n            background: linear-gradient(135deg, var(--coral), #FF8C42);\n            color: white;\n            padding: 40px 20px;\n            border-radius: 16px;\n            margin-bottom: 40px;\n        }\n        h1 {\n            font-size: 2.8rem;\n            margin: 0 0 12px;\n            font-weight: 700;\n        }\n        .subtitle {\n            font-size: 1.3rem;\n            opacity: 0.95;\n            margin: 0;\n        }\n        .section {\n            background: white;\n            padding: 32px;\n            border-radius: 16px;\n            margin-bottom: 32px;\n            box-shadow: 0 4px 15px rgba(0,0,0,0.05);\n        }\n        h2 {\n            color: var(--coral);\n            border-bottom: 3px solid var(--coral);\n            padding-bottom: 12px;\n            margin-bottom: 24px;\n            font-size: 1.75rem;\n        }\n        h3 {\n            color: var(--dark);\n            margin: 24px 0 12px;\n            font-size: 1.35rem;\n        }\n        .plan-grid {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));\n            gap: 24px;\n        }\n        .plan {\n            border: 3px solid #eee;\n            padding: 28px;\n            border-radius: 14px;\n            transition: all 0.3s ease;\n        }\n        .plan.featured {\n            border-color: var(--coral);\n            transform: scale(1.03);\n            box-shadow: 0 10px 25px rgba(255,107,53,0.2);\n        }\n        .plan-name {\n            font-size: 1.4rem;\n            font-weight: 600;\n            color: var(--dark);\n            margin-bottom: 8px;\n        }\n        .price {\n            font-size: 1.6rem;\n            font-weight: 700;\n            color: var(--coral);\n            margin: 16px 0;\n        }\n        .annual {\n            color: #888;\n            font-size: 0.95rem;\n        }\n        ul {\n            padding-left: 20px;\n        }\n        li {\n            margin: 10px 0;\n        }\n        details {\n            margin-bottom: 20px;\n            border: 1px solid #eee;\n            border-radius: 10px;\n            overflow: hidden;\n        }\n        summary {\n            padding: 18px 22px;\n            font-weight: 600;\n            cursor: pointer;\n            background: #f9f5f0;\n            list-style: none;\n        }\n        summary::-webkit-details-marker {\n            display: none;\n        }\n        .answer {\n            padding: 18px 22px;\n            background: white;\n        }\n        .cta {\n            text-align: center;\n            margin: 40px 0 20px;\n        }\n        .btn {\n            display: inline-block;\n            background: var(--coral);\n            color: white;\n            padding: 16px 40px;\n            border-radius: 50px;\n            text-decoration: none;\n            font-weight: 600;\n            font-size: 1.1rem;\n            box-shadow: 0 6px 15px rgba(255,107,53,0.3);\n            transition: all 0.3s ease;\n        }\n        .btn:hover {\n            transform: translateY(-4px);\n            box-shadow: 0 10px 20px rgba(255,107,53,0.4);\n        }\n        .footer {\n            text-align: center;\n            font-size: 0.9rem;\n            color: #888;\n            padding: 30px 0 10px;\n        }\n        @media (max-width: 640px) {\n            h1 { font-size: 2.4rem; }\n            .section { padding: 24px 18px; }\n        }\n    </style>\n\n\n    <main>\n        <header>\n            <h1>小火箭id</h1>\n            <p class=\"subtitle\">专业 VPN 加速器 · 机场订阅 · 客户端下载</p>\n        </header>\n\n        <div class=\"section\">\n            <h2>品牌简介</h2>\n            <p>小火箭id 是一款安全稳定的高速 VPN 加速器与机场订阅平台，提供极致网络加速体验。无论你是个人用户还是团队，都能通过小火箭id 突破地理限制，享受 4K 流媒体解锁、游戏优化与隐私保护。</p>\n        </div>\n\n        <div class=\"section\">\n            <h2>使用场景</h2>\n            <p>小火箭id 完美适配以下场景：</p>\n            <ul>\n                <li>海外旅游与商务出差网络加速</li>\n                <li>全节点原生解锁 Netflix、Disney+、YouTube 等流媒体</li>\n                <li>IPLC 专线优化游戏延迟与丢包</li>\n                <li>家庭多设备同时在线高速连接</li>\n                <li>企业级私有路由与专属节点定制</li>\n            </ul>\n        </div>\n\n        <div class=\"section\">\n            <h2>操作说明</h2>\n            <h3>第 1 步：访问官网</h3>\n            <p>进入小火箭id 官方下载页面。</p>\n            <h3>第 2 步：选择客户端</h3>\n            <p>根据您的设备选择对应版本：Windows / macOS / iOS / Android / 路由器 / 浏览器扩展。</p>\n            <h3>第 3 步：快速安装</h3>\n            <p>点击下载即安装，注册账号后即可连接任意线路。</p>\n            <h3>第 4 步：选择线路</h3>\n            <p>从海量节点中选择优质线路，享受极速加速。</p>\n        </div>\n\n        <div class=\"section\">\n            <h2>套餐选择</h2>\n            <div class=\"plan-grid\">\n                <div class=\"plan\">\n                    <div class=\"plan-name\">基础版</div>\n                    <div class=\"price\">¥15/月</div>\n                    <div class=\"annual\">按年付仅需 ¥150/年</div>\n                    <ul>\n                        <li>每月 100GB 极速流量</li>\n                        <li>支持 3 台设备同时在线</li>\n                        <li>解锁基础流媒体</li>\n                        <li>普通线路节点池</li>\n                    </ul>\n                </div>\n                <div class=\"plan featured\">\n                    <div class=\"plan-name\">旗舰版</div>\n                    <div class=\"price\">¥35/月</div>\n                    <div class=\"annual\">按年付仅需 ¥350/年</div>\n                    <ul>\n                        <li>每月 300GB 极速流量</li>\n                        <li>支持 5 台设备同时在线</li>\n                        <li>全节点原生流媒体解锁</li>\n                        <li>IPLC 专线游戏加速优化</li>\n                        <li>7x24 优先工单支持</li>\n                    </ul>\n                </div>\n                <div class=\"plan\">\n                    <div class=\"plan-name\">团队版</div>\n                    <div class=\"price\">¥85/月</div>\n                    <div class=\"annual\">按年付仅需 ¥850/年</div>\n                    <ul>\n                        <li>每月 1000GB 极速流量</li>\n                        <li>支持 20 台设备同时在线</li>\n                        <li>VIP 专属高带宽节点</li>\n                        <li>支持企业定制路由</li>\n                        <li>专属客户经理服务</li>\n                    </ul>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"section\">\n            <h2>常见问题</h2>\n            <details>\n                <summary>小火箭id 是机场还是 VPN？</summary>\n                <div class=\"answer\">小火箭id 同时提供机场订阅与专业 VPN 加速器服务，可满足个人与企业不同需求。</div>\n            </details>\n            <details>\n                <summary>支持哪些设备和系统？</summary>\n                <div class=\"answer\">Windows、macOS、iOS、Android、路由器、浏览器扩展全平台支持。</div>\n            </details>\n            <details>\n                <summary>如何安全下载官方客户端？</summary>\n                <div class=\"answer\">请仅在官网下载，安装包会自动校验签名，确保零风险。</div>\n            </details>\n            <details>\n                <summary>退款政策如何？</summary>\n                <div class=\"answer\">30天无理由退款，符合条件可立即处理。</div>\n            </details>\n            <details>\n                <summary>客户支持服务是什么？</summary>\n                <div class=\"answer\">旗舰版及以上可获得 7x24 优先工单与专属客户经理。</div>\n            </details>\n        </div>\n\n        <div class=\"cta\">\n            <a href=\"#download\" class=\"btn\">立即下载小火箭id 客户端</a>\n        </div>\n\n        <div class=\"footer\">\n            © 2025 小火箭id | 官网下载 | 隐私保护 | 安全稳定\n        </div>\n    <section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>\n\n",
+          "hash": "75f27a322737fbc3c41f28f3b30ca45fe77b4066dc4973e9385629a814dcc6a1",
+          "seo": {
+            "title": "小火箭id - VPN加速器 机场订阅 客户端下载",
+            "keywords": "小火箭id, VPN加速器, 机场订阅, 客户端下载, 网络加速, 流媒体解锁",
+            "description": "小火箭id为您提供专业的VPN加速器与机场订阅服务，安全稳定的网络加速方案，解锁全球流媒体与游戏加速。立即下载官方客户端，享受高速稳定连接。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "liovybq.cn",
+    "host": "p-e8c62d973b.liovybq.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "0ca6808a0b0538b5e1b3876033fb3c86e136a3ebf12c53f2c5973eda187526f8",
+    "sitemap.xml": "fc598e7ebadd556fe275460a8b97854f914282b1bdf6efa6fbbc93d2fc236318",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "8261f29ad90e2f7524614660cea412de391ef5a11a27152932dd49e2d76a66f2",
+    "robots.txt": "d3f0b6c47db6d5f6eb2c319c4fd2f22a8e90154ed440bc259574a3c9e190dcdc",
+    "93061f9f84d4583ff2af1c5d4d87fa11.txt": "1e705f48e83ee378548a46b16a5ae6e7eae24c48fe3b8de82386747bad30bc9b"
+  },
+  "revision": "01b559a76108b91163cdadad254772c8cd4570d7e8797e386799941524e5ae6a"
+}
